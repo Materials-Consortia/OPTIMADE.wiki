@@ -12,10 +12,12 @@ Once it is clear how to proceed, submit your proposed changes:
 1. Check out the `develop` branch (already checked out by default)
 1. Create a new branch, e.g. `issue_35_structure_symmetry`
 1. Create a [pull request](https://github.com/Materials-Consortia/OPTiMaDe/pulls) with a brief description of your changes
+1. For pull requests associated to issues that have a `type` label that is not `bug` or `minor-fix`, but requires agreement, send out another mail to the mailing list to make sure everybody can check the PR and give comments. 
 
 In order to be accepted into the specification, 
 1. your changes will need to be reviewed and approved by at least one OPTiMaDe member
-1. your changes will remain unmerged for a grace period of 2 weeks in order to allow for comments from other OPTiMaDe members
+1. your changes will remain unmerged for a grace period of 2 weeks (after the email sent to the mailing list, described in the last point above)  in order to allow for comments from other OPTiMaDe members. 
+1. If no opinions against it have been raised, the Pull Request can be merged. If contrary opinions are raised, either they can be raised by adaptations of the PR, or the discussion needs to be brought to the following OPTiMaDe meeting.
 
 ## Releasing a new version
 
@@ -23,3 +25,10 @@ At any time, the `master` branch contains the current official version of the OP
 
 Every now and then, the `develop` branch is merged into the `master` branch, including the latest changes.
 Whenever this happens, the OPTiMaDe version number is increased following [semantic versioning](https://semver.org/).
+
+Also, the version in develop should always have an alpha prefix (e.g. `vX.Y.Za`), and when merging into master one should
+- create a `release_vX.Y.Z` branch out of develop
+- change the version number from `release_vX.Y.Za` to `release_vX.Y.Z`
+- merge into `master`
+- merge `master` into `develop`
+- immediately change the release version from `release_vX.Y.Z` to `release_vX.Y.(Z+1)a`
