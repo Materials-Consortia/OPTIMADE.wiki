@@ -16,3 +16,10 @@ Once it is clear how to proceed, submit your proposed changes:
 In order to be accepted into the specification, 
 1. your changes will need to be reviewed and approved by at least one OPTiMaDe member
 1. your changes will remain unmerged for a grace period of 2 weeks in order to allow for comments from other OPTiMaDe members
+
+## Releasing a new version
+
+At any time, the `master` branch contains the current official version of the OPTiMaDe specification.
+
+Every now and then, the `develop` branch is merged into the `master` branch, including the latest changes.
+Whenever this happens, the OPTiMaDe version number is increased following [semantic versioning](https://semver.org/).
