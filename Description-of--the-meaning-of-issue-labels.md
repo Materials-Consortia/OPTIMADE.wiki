@@ -1,5 +1,4 @@
 Labels for issues are grouped in groups by their prefix.
-
 Here we describe the intended purpose for each group.
 
 ## Type
