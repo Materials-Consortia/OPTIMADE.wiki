@@ -1,3 +1,4 @@
 Welcome to the OPTiMaDe wiki!
 
-[[Description of the meaning of issue labels]]
+ * [[How to contribute]]
+ * [[Description of issue labels]]
