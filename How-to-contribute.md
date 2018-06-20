@@ -2,7 +2,7 @@
 
 In order to amend the OPTiMaDe specification, please first [open an issue](https://github.com/Materials-Consortia/OPTiMaDe/issues) describing your proposed changes.
 
-If your issue requires broad discussion, please notify the [OPTiMaDe mailing list](mailto:dev@optimade.org).
+If your issue requires broad discussion, please notify the OPTiMaDe mailing list. If you are not a member, please contact one of the [contributors](https://github.com/Materials-Consortia/OPTiMaDe/graphs/contributors) to bring your issue to the lists attention.
 
 ## Submit proposed changes
 
@@ -12,7 +12,7 @@ Once it is clear how to proceed, submit your proposed changes:
 1. Check out the `develop` branch (already checked out by default)
 1. Create a new branch, e.g. `issue_35_structure_symmetry`
 1. Create a [pull request](https://github.com/Materials-Consortia/OPTiMaDe/pulls) with a brief description of your changes
-1. For pull requests associated to issues that have a `type` label that is not `bug` or `minor-fix`, but requires agreement, send out another mail to the [mailing list](mailto:dev@optimade.org) to make sure everybody can check the PR and give comments. 
+1. For pull requests addressing issues that require discussion (not `bug`/`minor-fix` types), notify the OPTiMaDe developer email lists to allow for feedback on the PR. 
 
 In order to be accepted into the specification, 
 1. your changes will need to be reviewed and approved by at least one OPTiMaDe member
