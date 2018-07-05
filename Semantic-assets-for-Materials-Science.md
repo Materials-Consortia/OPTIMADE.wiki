@@ -8,4 +8,4 @@ This is a loose list of keyword lists, taxonomies and ontologies (some tied to s
 * [Materials information file](http://citrineinformatics.github.io/mif-documentation )
 
 To be specified in more detail:
-* Terms used in materials database projects but seemingly defined less stringently than those given above, e.g, Materials Project, AFLOWLIB, oqmd, Materials Mloud, etc.
+* Terms used in materials database projects but seemingly defined less stringently than those given above, e.g, Materials Project, AFLOWLIB, oqmd, Materials Cloud, etc.
