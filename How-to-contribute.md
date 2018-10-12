@@ -15,7 +15,7 @@ Once it is clear how to proceed, submit your proposed changes:
 1. For pull requests addressing issues that require discussion (not `bug`/`minor-fix` types), notify the OPTiMaDe developer email lists to allow for feedback on the PR. 
 
 In order to be accepted into the specification, 
-1. your changes will need to be reviewed and approved by at least one OPTiMaDe member
+1. your changes will need to be reviewed and approved by at least two OPTiMaDe members
 1. your changes will remain unmerged for a grace period of 2 weeks (after the email sent to the mailing list, described in the last point above)  in order to allow for comments from other OPTiMaDe members. 
 1. If no opinions against it have been raised, the Pull Request can be merged. If contrary opinions are raised, either they can be raised by adaptations of the PR, or the discussion needs to be brought to the following OPTiMaDe meeting.
 
