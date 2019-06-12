@@ -7,5 +7,5 @@ The procedure for releasing a new version is as follows:
  1. `develop`: increase the (appropriate) version number and append the `-develop` suffix
 
 
-Note: For historical reasons, versions `v0.9.6` and `v0.9.7` were never tagged.
+Note: For historical reasons, versions `v0.9.6` and `v0.9.7` were never released/tagged.
 By default, however, it is understood that the version number should only be increased *after* a new release has been made.
