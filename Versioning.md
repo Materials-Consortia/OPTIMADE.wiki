@@ -3,7 +3,7 @@ The procedure for releasing a new version is as follows:
  1. Check that the specification is internally consistent and "ready for release"
  1. `master`: Merge the `develop` branch into the `master` branch (use the github interface: "new pull request", and make sure to select to merge develop into master) 
  1. `master`: Remove the `-develop` suffix from the version number in the title of the `optimade.md` specification
- 1. `master`: Use the github interface to create a release in `master` with the new version number, e.g. `v0.9.8`. (Make sure to select to tag `master` as the UI will default to `develop`.) 
+ 1. `master`: Use the github interface to create a release in `master` with the new version number, e.g. `v0.9.8`. (Make sure to select to tag `master` as the UI will default to `develop`.) This will create a tag in the git repository. 
  1. `develop`: increase the patch version number to reflect the next release target (e.g. `v0.9.8` => `v0.9.9`)
 
 Note: For historical reasons, versions `v0.9.6` and `v0.9.7` were never released/tagged.
