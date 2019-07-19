@@ -9,5 +9,3 @@ The procedure for releasing a new version is as follows:
 
 Note: For historical reasons, versions `v0.9.6` and `v0.9.7` were never released/tagged.
 By default, however, it is understood that the version number should only be increased *after* a new release has been made.
-
-**Note**: Upon the next release (v0.10.1, change [this page on the OPTiMaDe website](http://www.optimade.org/optimade) so that it links to the master and develop branches of GitHub, rather than copy-paste it. Maybe reuse the text from the README.md explaining the meaning and suggested use of the two branches. Then, remove this note.
