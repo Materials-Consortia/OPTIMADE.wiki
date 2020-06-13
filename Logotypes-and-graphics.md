@@ -1,3 +1,5 @@
+Logotypes from [OPTIMADE issue #185](https://github.com/Materials-Consortia/OPTIMADE/issues/185)
+
 # Logo without text
 
 * [SVG](https://raw.githubusercontent.com/wiki/Materials-Consortia/OPTIMADE/images/logos/optimade-no-text.svg)
