@@ -12,7 +12,7 @@ Once it is clear how to proceed, submit your proposed changes:
 1. Check out the `develop` branch (already checked out by default)
 1. Create a new branch, e.g. `issue_35_structure_symmetry`
 1. Create a [pull request](https://github.com/Materials-Consortia/OPTIMADE/pulls) with a brief description of your changes
-1. For pull requests addressing issues that require discussion (not `bug`/`minor-fix` types), notify the OPTiMaDe developer email lists to allow for feedback on the PR. 
+1. For pull requests addressing issues that require discussion (not `bug`/`minor-fix` types), notify the OPTIMADE developer email lists to allow for feedback on the PR. 
 
 In order to be accepted into the specification, 
 1. your changes will need to be reviewed and approved by at least two OPTIMADE members
