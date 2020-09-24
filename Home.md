@@ -1,4 +1,4 @@
-Welcome to the OPTiMaDe wiki!
+Welcome to the OPTIMADE wiki!
 
  * [[How to contribute]]
  * [[New release (How to)]]
