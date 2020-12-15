@@ -1,7 +1,7 @@
 The procedure for releasing a new version is as follows:
 
 1. `develop`: Merge PRs that should go into the release.
-   Check that the specification is internally consistent and "ready for release".
+   Check that the specification is internally consistent and "ready for release". It is strongly suggested that the "release manager" runs `make audit` and `make fix_spelling` locally as part of these checks.
 2. `develop`: Create PR that updates the version at the top of `optimade.rst`. Merge this PR against `develop` as the last thing before releasing.
 3. `master`: Merge the `develop` branch into the `master` branch:
    1. Create PR on GitHub ([Link](https://github.com/Materials-Consortia/OPTiMaDe/compare/master...develop)).
