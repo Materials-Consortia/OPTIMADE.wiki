@@ -21,7 +21,7 @@ Note: the font is [Raleway](https://fonts.google.com/specimen/Raleway).
 * [PNG with transparent background](https://raw.githubusercontent.com/wiki/Materials-Consortia/OPTIMADE/images/logos/optimade-text-below-transparent-bg.png)
 ![optimade-text-below-transparent-bg.png](https://raw.githubusercontent.com/wiki/Materials-Consortia/OPTIMADE/images/logos/optimade-text-below-transparent-bg.png)
 
-* [PNG with while background](https://raw.githubusercontent.com/wiki/Materials-Consortia/OPTIMADE/images/logos/optimade-text-below-white-bg.png)
+* [PNG with white background](https://raw.githubusercontent.com/wiki/Materials-Consortia/OPTIMADE/images/logos/optimade-text-below-white-bg.png)
 ![optimade-text-below-white-bg.png](https://raw.githubusercontent.com/wiki/Materials-Consortia/OPTIMADE/images/logos/optimade-text-below-white-bg.png)
 
 * Logo with text to the right
@@ -32,6 +32,6 @@ Note: the font is [Raleway](https://fonts.google.com/specimen/Raleway).
 * [PNG with transparent background](https://raw.githubusercontent.com/wiki/Materials-Consortia/OPTIMADE/images/logos/optimade-text-right-transparent-bg.png)
 ![optimade-text-right-transparent-bg.png](https://raw.githubusercontent.com/wiki/Materials-Consortia/OPTIMADE/images/logos/optimade-text-right-transparent-bg.png)
 
-* [PNG with white background](https://raw.githubusercontent.com/wiki/Materials-Consortia/OPTIMADE/images/logos/optimade-text-right-transparent-bg.png)
+* [PNG with white background](https://raw.githubusercontent.com/wiki/Materials-Consortia/OPTIMADE/images/logos/optimade-text-right-white-bg.png)
 
-![optimade-text-right-white-bg.png](https://raw.githubusercontent.com/wiki/Materials-Consortia/OPTIMADE/images/logos/optimade-text-right-transparent-bg.png)
+![optimade-text-right-white-bg.png](https://raw.githubusercontent.com/wiki/Materials-Consortia/OPTIMADE/images/logos/optimade-text-right-white-bg.png)
