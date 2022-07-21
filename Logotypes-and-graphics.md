@@ -36,6 +36,6 @@ Note: the font is [Raleway](https://fonts.google.com/specimen/Raleway).
 
 ![optimade-text-right-white-bg.png](https://raw.githubusercontent.com/wiki/Materials-Consortia/OPTIMADE/images/logos/optimade-text-right-white-bg.png)
 
-* [Animated SVG](https://matsci.org/uploads/default/original/2X/4/41fe9f01bedea481c3759e9e5c70e437798fb03d.svg)
+* [Animated SVG (CC-BY 4.0) from Evgeny Blokhin](https://matsci.org/uploads/default/original/2X/4/41fe9f01bedea481c3759e9e5c70e437798fb03d.svg). [Originally posted on the OPTIMADE matsci.org forum](https://matsci.org/t/optimade-animation-live-logo-released-under-cc-by-4-0/43568/2) 
 
 ![Animated SVG](https://matsci.org/uploads/default/original/2X/4/41fe9f01bedea481c3759e9e5c70e437798fb03d.svg)
