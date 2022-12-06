@@ -17,3 +17,5 @@ The procedure for releasing a new version is as follows:
 
 Note: For historical reasons, versions `v0.9.6` and `v0.9.7` were never released/tagged.
 By default, however, it is understood that the version number should only be increased *after* a new release has been made.
+
+Ideally, release candidates suffixed with `-rc.<n>` should be made available for provider implementation before the official release.
