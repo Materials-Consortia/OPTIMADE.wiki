@@ -1,4 +1,13 @@
-The procedure for releasing a new version is as follows:
+# Release instructions
+
+## Pre-release checklist
+
+- [ ] Check AUTHORS is up to date
+- [ ] Update the CHANGELOG
+- [ ] Review changes since the last versions and decide whether the new version number is appropriate
+- [ ] Ideally release 1 or 2 release candidates in the weeks/months before the main release
+
+## Release procedure
 
 1. `develop`: Merge PRs that should go into the release.
    - Check that the specification is internally consistent and "ready for release".
@@ -14,6 +23,7 @@ The procedure for releasing a new version is as follows:
          Note: If this was _not_ successful, you should merge a "fixing" PR into `develop` that makes it possible to merge using fast-forwarding (`ff`).
 4. `master`: Use the GitHub interface to create a release on the latest commit in `master` with the new version number, e.g. `v1.0.0`. (Make sure to select to tag `master` as the UI will default to `develop`.) This will create a tag in the git repository.
 5. `develop`: Create a PR that updates the version string at the top of `optimade.rst` in the `develop`  branch to add the suffix `~develop` to the version number. (Note: this [intentionally breaks semantic versioning for non-released develop versions](https://github.com/Materials-Consortia/OPTIMADE/issues/255).)
+6. Archive the released specification text on Zenodo as a new version of https://doi.org/10.5281/zenodo.4195050 (currently only @ml-evs can do this -- if you are reading this in 100 years then i) I am dead, ii) hopefully Zenodo would have added support for organizational control of records)
 
 Note: For historical reasons, versions `v0.9.6` and `v0.9.7` were never released/tagged.
 By default, however, it is understood that the version number should only be increased *after* a new release has been made.
