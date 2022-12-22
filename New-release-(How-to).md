@@ -30,3 +30,4 @@ Note: For historical reasons, versions `v0.9.6` and `v0.9.7` were never released
 By default, however, it is understood that the version number should only be increased *after* a new release has been made.
 
 Ideally, release candidates suffixed with `-rc.<n>` should be made available for provider implementation before the official release.
+These should be considered as a feature freeze, but implementation details may change slightly in the final release.
