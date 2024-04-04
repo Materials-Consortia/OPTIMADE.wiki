@@ -7,6 +7,7 @@
 - [ ] Spellcheck the new specification text with `make spell` and interactively add any new words to the wordlist with `make fix_spelling`
 - [ ] Review changes since the last versions and decide whether the new version number is appropriate
 - [ ] Ideally release 1 or 2 release candidates in the weeks/months before the main release
+- [ ] Check the HTML build of the specification and update the `gh-pages` branch to point to the latest release
 
 ## Release procedure
 
