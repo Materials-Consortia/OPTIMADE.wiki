@@ -26,7 +26,7 @@
 4. `master`: Use the GitHub interface to create a release on the latest commit in `master` with the new version number, e.g. `v1.0.0`. (Make sure to select to tag `master` as the UI will default to `develop`.) This will create a tag in the git repository.
 5. `develop`: Create a PR that updates the version string at the top of `optimade.rst` in the `develop`  branch to add the suffix `~develop` to the version number. (Note: this [intentionally breaks semantic versioning for non-released develop versions](https://github.com/Materials-Consortia/OPTIMADE/issues/255).)
 6. Verify that https://www.optimade.org/specification directs to the latest version -- if the gh actions failed, it may be simpler to manually build and push this spec to the `gh-pages` branch of https://github.com/Materials-Consortia/specification.
-7. Archive the released specification text on Zenodo as a new version of https://doi.org/10.5281/zenodo.4195050 (currently only @ml-evs can do this -- if you are reading this in 100 years then i) I am dead, ii) hopefully Zenodo would have added support for organizational control of records)
+7. Archive the released specification text on Zenodo as a new version of https://doi.org/10.5281/zenodo.4195050 ~(currently only @ml-evs can do this -- if you are reading this in 100 years then i) I am dead, ii) hopefully Zenodo would have added support for organizational control of records)~ -- hopefully now many people have the power to do this
 
 Note: For historical reasons, versions `v0.9.6` and `v0.9.7` were never released/tagged.
 By default, however, it is understood that the version number should only be increased *after* a new release has been made.
